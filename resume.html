@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishabh Kulshrestha — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0f0e0c;--ink-m:#56524e;--ink-f:#9a9590;
+  --paper:#faf9f6;--paper-w:#f3f0ea;--paper-mid:#e8e3d9;
+  --accent:#1a3a2a;--accent-m:#2d5c41;--accent-l:#4a8c64;--accent-p:#e8f0eb;
+  --gold:#b5882a;--gold-p:#f5ead0;--line:#d6d0c4;
+  --serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif
+}
+html{font-size:15px}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+.page{max-width:920px;margin:0 auto;padding-bottom:80px}
+
+/* HEADER */
+.hd{display:grid;grid-template-columns:1fr auto;align-items:end;gap:32px;padding:60px 56px 44px;border-bottom:1px solid var(--line);position:relative}
+.hd::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent) 0%,var(--accent-l) 60%,var(--gold) 100%)}
+.name{font-family:var(--serif);font-size:clamp(2.2rem,5vw,3.6rem);font-weight:300;letter-spacing:-0.02em;line-height:1.05}
+.name em{font-style:italic;color:var(--accent-m)}
+.title-row{margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rtag{font-size:.68rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-m);background:var(--accent-p);border:1px solid #c8ddd0;padding:4px 12px;border-radius:100px}
+.yrtag{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-f)}
+.contact{text-align:right;min-width:190px}
+.contact a,.contact span{display:block;font-size:.8rem;color:var(--ink-m);text-decoration:none;line-height:1.95;transition:color .15s}
+.contact a:hover{color:var(--accent-m)}
+.contact a.li{color:var(--accent-m);font-weight:500}
+.avail{margin-top:8px;font-size:.68rem;color:var(--gold);font-weight:500;letter-spacing:.05em;background:var(--gold-p);border:1px solid #e0c882;border-radius:100px;padding:3px 10px;display:inline-block}
+
+/* BODY */
+.body{display:grid;grid-template-columns:1fr 255px}
+.main{padding:48px 44px 48px 56px;border-right:1px solid var(--line)}
+.side{padding:48px 36px 48px 32px}
+
+/* SECTION LABEL */
+.sl{font-size:.62rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-f);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.sl::after{content:'';flex:1;height:1px;background:var(--line)}
+.section+.section{margin-top:40px}
+
+/* SUMMARY */
+.summary{font-family:var(--serif);font-size:1rem;font-weight:300;line-height:1.8;color:var(--ink-m);margin-bottom:40px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+.summary strong{font-weight:400;color:var(--ink)}
+
+/* EXP */
+.exp{padding-bottom:32px;margin-bottom:32px;border-bottom:1px solid var(--paper-mid)}
+.exp:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}
+.eh{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start;margin-bottom:3px}
+.co{font-family:var(--serif);font-size:1rem;font-weight:400;color:var(--ink);letter-spacing:-.01em}
+.cotype{font-family:var(--sans);font-size:.73rem;color:var(--ink-f);font-weight:300;font-style:italic;margin-left:4px}
+.db{font-size:.7rem;color:var(--ink-f);white-space:nowrap;font-variant-numeric:tabular-nums;margin-top:3px}
+.role{font-size:.67rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-m);margin-bottom:11px}
+.bl{list-style:none;padding:0}
+.bl li{font-size:.845rem;color:var(--ink-m);line-height:1.6;padding-left:15px;margin-bottom:6px;position:relative}
+.bl li::before{content:'–';position:absolute;left:0;color:var(--accent-l);font-weight:300}
+.n{font-weight:500;color:var(--ink)}
+
+/* SIDEBAR */
+.ss{margin-bottom:32px}
+.ss:last-child{margin-bottom:0}
+.edu{margin-bottom:18px}
+.edu:last-child{margin-bottom:0}
+.sch{font-family:var(--serif);font-size:.88rem;font-weight:400;color:var(--ink);line-height:1.3}
+.deg{font-size:.76rem;color:var(--ink-m);margin-top:2px}
+.yr{font-size:.7rem;color:var(--ink-f)}
+.enote{font-size:.68rem;color:var(--accent-m);background:var(--accent-p);border-radius:4px;padding:2px 7px;display:inline-block;margin-top:4px;font-weight:500}
+
+/* SKILLS */
+.skg{margin-bottom:15px}
+.skg:last-child{margin-bottom:0}
+.skcat{font-size:.64rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-f);margin-bottom:6px}
+.skt-wrap{display:flex;flex-wrap:wrap;gap:4px}
+.skt{font-size:.7rem;color:var(--ink-m);background:var(--paper-w);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.skt.p{color:var(--accent);background:var(--accent-p);border-color:#c8ddd0;font-weight:500}
+
+/* CERTS */
+.cert{font-size:.75rem;color:var(--ink-m);line-height:1.55;padding-left:10px;border-left:2px solid var(--line);margin-bottom:9px}
+.cert:last-child{margin-bottom:0}
+.cert strong{color:var(--ink);font-weight:500;display:block;font-size:.72rem}
+
+/* LANG */
+.lr{margin-bottom:12px}
+.ln{font-size:.8rem;font-weight:500;color:var(--ink)}
+.ll{font-size:.68rem;color:var(--ink-f)}
+.lbar{height:3px;background:var(--paper-mid);border-radius:99px;margin:5px 0 2px;overflow:hidden}
+.lf{height:100%;border-radius:99px}
+
+/* CALLOUT */
+.callout{background:var(--accent-p);border:1px solid #c8ddd0;border-radius:8px;padding:11px 13px;margin-top:28px}
+.callout-l{font-size:.62rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-m);margin-bottom:3px}
+.callout-t{font-size:.76rem;color:var(--accent);line-height:1.5}
+
+@media(max-width:700px){
+  .hd{grid-template-columns:1fr;padding:36px 20px 28px}
+  .contact{text-align:left}.avail{display:block;text-align:left}
+  .body{grid-template-columns:1fr}
+  .main{padding:36px 20px;border-right:none;border-bottom:1px solid var(--line)}
+  .side{padding:36px 20px}
+}
+@media print{
+  .hd::before,.callout,.rtag,.enote,.skt.p{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hd">
+  <div>
+    <h1 class="name">Rishabh <em>Kulshrestha</em></h1>
+    <div class="title-row">
+      <span class="rtag">Revenue Operations &amp; Commercial Analytics</span>
+      <span class="yrtag">7+ Years</span>
+    </div>
+  </div>
+  <div class="contact">
+    <span>+91 97616 69819</span>
+    <a href="mailto:kul.rishabh7@gmail.com">kul.rishabh7@gmail.com</a>
+    <a class="li" href="https://www.linkedin.com/in/rishabhkulshrestha/" target="_blank">linkedin.com/in/rishabhkulshrestha ↗</a>
+    <span class="avail">EU Blue Card Eligible · No Sponsorship Required</span>
+  </div>
+</header>
+
+<div class="body">
+
+<!-- MAIN -->
+<main class="main">
+
+  <p class="summary">
+    Revenue Operations and commercial analytics professional with <strong>7+ years</strong> across FP&amp;A, CRM management, and GTM analytics — spanning <strong>global asset management, fintech, and enterprise SaaS</strong>. Proven track record building financial planning frameworks, optimising Salesforce CRM and revenue workflows, and delivering data-driven commercial insights across <strong>EMEA, APAC, and global markets</strong>. Open to Berlin, Munich, Hamburg, Frankfurt.
+  </p>
+
+  <section class="section">
+    <h2 class="sl">Experience</h2>
+
+    <div class="exp">
+      <div class="eh">
+        <div>
+          <span class="co">Sun Life Capital (SLC Management)</span>
+          <span class="cotype">Global Financial Services · $180B AUM</span>
+        </div>
+        <span class="db">Nov 2024 – Present</span>
+      </div>
+      <div class="role">Commercial Operations &amp; Analytics – FP&amp;A · Assistant Manager</div>
+      <ul class="bl">
+        <li>Managed end-to-end commercial operations and financial planning across an <span class="n">85-person</span> organisation spanning <span class="n">4 regional markets</span> including UK and EMEA</li>
+        <li>Designed bottom-up revenue models and quarterly reforecasting — improving forecast accuracy to <span class="n">90%+</span> across 3 consecutive quarters</li>
+        <li>Built Salesforce CRM infrastructure with pipeline workflows, automated sequences, and dashboards — reducing manual reporting by <span class="n">8 hrs/week</span></li>
+        <li>Designed commission and incentive plan structures modelling payout scenarios and quota distributions aligned with revenue targets</li>
+        <li>Produced executive KPI reporting and management accounts for senior leadership and board audiences</li>
+        <li>Partnered with Finance on annual budget setting, headcount planning, and commercial investment decisions</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="eh">
+        <div>
+          <span class="co">MobiKwik</span>
+          <span class="cotype">Digital Payments &amp; Fintech · 50M+ monthly users</span>
+        </div>
+        <span class="db">Jul 2023 – Oct 2024</span>
+      </div>
+      <div class="role">Revenue Operations, Corporate Development, CRM &amp; GTM · Analyst</div>
+      <ul class="bl">
+        <li>Managed RevOps and CRM analytics — configuring Salesforce workflows and SQL dashboards tracking <span class="n">25+</span> enterprise relationships</li>
+        <li>Replaced manual reporting with structured analytics infrastructure, improving forecast reliability by <span class="n">40%</span></li>
+        <li>Built GTM analytics identifying <span class="n">3 new high-value market segments</span> contributing to <span class="n">20% enterprise revenue growth</span> within 15 months</li>
+        <li>Developed pricing analytics frameworks improving deal margins and produced financial reporting for founding team and institutional investors</li>
+        <li>Managed GTM planning for 3 new business verticals, each positioned for <span class="n">$5M+ ARR</span> within year one</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="eh">
+        <div>
+          <span class="co">Genpact</span>
+          <span class="cotype">Financial Services Transformation &amp; Analytics</span>
+        </div>
+        <span class="db">Dec 2020 – Dec 2022</span>
+      </div>
+      <div class="role">Commercial Operations &amp; FP&amp;A Advisory · Assistant Manager – Consultant</div>
+      <ul class="bl">
+        <li>Led <span class="n">6+ advisory engagements</span> for financial services and SaaS clients managing <span class="n">$500M+</span> annual revenue — designing revenue forecasting, CRM optimisation, and GTM analytics</li>
+        <li>Designed CRM process optimisation for 3 clients — reducing average commercial cycle by <span class="n">20%</span></li>
+        <li>Won <span class="n">3 repeat mandates</span> from existing clients based on precision of financial analysis and quality of commercial operations advisory</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="eh">
+        <div>
+          <span class="co">PeopleStrong</span>
+          <span class="cotype">PE-backed Enterprise SaaS Platform</span>
+        </div>
+        <span class="db">Aug 2018 – Nov 2020</span>
+      </div>
+      <div class="role">Commercial Operations, CRM &amp; Commercial Finance · Lead</div>
+      <ul class="bl">
+        <li>Implemented Salesforce Sales Cloud for a <span class="n">20-person</span> commercial team — custom objects, pipeline workflows, permission sets, and performance dashboards</li>
+        <li>Built annual budget models and revenue forecasts consumed by PE board members on monthly and quarterly basis</li>
+        <li>Reduced commercial reporting time by <span class="n">6 hrs/week</span> through SQL and BI automation</li>
+        <li>Built churn risk models enabling proactive intervention contributing to a <span class="n">90%+ renewal rate</span></li>
+      </ul>
+    </div>
+
+  </section>
+</main>
+
+<!-- SIDEBAR -->
+<aside class="side">
+
+  <div class="ss">
+    <h2 class="sl">Education</h2>
+    <div class="edu">
+      <div class="sch">Masters' Union School of Business</div>
+      <div class="deg">MBA</div>
+      <div class="yr">2026</div>
+      <div><span class="enote">GPA 3.8 · Dean's List</span></div>
+    </div>
+    <div class="edu">
+      <div class="sch">SDA Bocconi, Italy</div>
+      <div class="deg">International Immersion Program</div>
+      <div class="yr">2025</div>
+    </div>
+    <div class="edu">
+      <div class="sch">IGNOU</div>
+      <div class="deg">B.Com Finance &amp; Accounting</div>
+      <div class="yr">2017</div>
+    </div>
+  </div>
+
+  <div class="ss">
+    <h2 class="sl">Core Skills</h2>
+    <div class="skg">
+      <div class="skcat">Financial Planning &amp; Analysis</div>
+      <div class="skt-wrap">
+        <span class="skt p">Revenue Forecasting</span>
+        <span class="skt p">Budgeting</span>
+        <span class="skt p">Variance Analysis</span>
+        <span class="skt">Driver-based Planning</span>
+        <span class="skt">Board Reporting</span>
+        <span class="skt">Headcount Planning</span>
+      </div>
+    </div>
+    <div class="skg">
+      <div class="skcat">Revenue Operations &amp; CRM</div>
+      <div class="skt-wrap">
+        <span class="skt p">Salesforce Sales Cloud</span>
+        <span class="skt">Pipeline Management</span>
+        <span class="skt">Commission Modelling</span>
+        <span class="skt">Client Lifecycle</span>
+      </div>
+    </div>
+    <div class="skg">
+      <div class="skcat">GTM Analytics</div>
+      <div class="skt-wrap">
+        <span class="skt p">SQL</span>
+        <span class="skt p">Tableau</span>
+        <span class="skt">Power BI</span>
+        <span class="skt">Looker</span>
+        <span class="skt">Cohort Analysis</span>
+        <span class="skt">Funnel Modelling</span>
+      </div>
+    </div>
+    <div class="skg">
+      <div class="skcat">Tools</div>
+      <div class="skt-wrap">
+        <span class="skt">HubSpot</span>
+        <span class="skt">Metabase</span>
+        <span class="skt">Excel (Advanced)</span>
+        <span class="skt">Bloomberg</span>
+        <span class="skt">SAP</span>
+        <span class="skt">Notion</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ss">
+    <h2 class="sl">Certifications</h2>
+    <div class="cert"><strong>Oxford Saïd · LBS · INSEAD</strong>Executive Coursework</div>
+    <div class="cert"><strong>CFA Institute</strong>CFA Level I</div>
+    <div class="cert"><strong>Technical University of Munich</strong>Cost Accounting</div>
+    <div class="cert"><strong>Salesforce</strong>Revenue Operations &amp; Commercial Analytics</div>
+    <div class="cert"><strong>Wharton (UPenn)</strong>Customer Analytics</div>
+    <div class="cert"><strong>IBM &amp; Google</strong>AI Agents · Project Management Professional</div>
+  </div>
+
+  <div class="ss">
+    <h2 class="sl">Languages</h2>
+    <div class="lr">
+      <div style="display:flex;justify-content:space-between">
+        <span class="ln">English</span><span class="ll">C1 · Professional</span>
+      </div>
+      <div class="lbar"><div class="lf" style="width:90%;background:var(--accent-m)"></div></div>
+    </div>
+    <div class="lr">
+      <div style="display:flex;justify-content:space-between">
+        <span class="ln">German</span><span class="ll">A1/A2 · In Progress</span>
+      </div>
+      <div class="lbar"><div class="lf" style="width:20%;background:var(--gold)"></div></div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <div class="callout-l">Relocation</div>
+    <div class="callout-t">Available for Germany — Berlin, Munich, Hamburg, Frankfurt. EU Blue Card eligible, self-sponsored.</div>
+  </div>
+
+</aside>
+</div>
+</div>
+</body>
+</html>
